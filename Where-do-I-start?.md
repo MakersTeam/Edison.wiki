@@ -17,4 +17,11 @@ The _Intel® XDK IoT Edition_ is a good option if you prefer programming in Java
 
 Finally, you will be guided through a blink example to test the correct functionality of your board.
 
-In case you face some inconveniences following the [Intel's Getting Started Guide](https://software.intel.com/en-us/iot/library/edison-getting-started), or if you have general questions about the Intel® Edison, you can post them in the [Intel's Edison Community](https://communities.intel.com/community/tech/edison/content). The community is very active and you will receive help in a short time.
+### Alternative Getting Started Guides
+The [Intel's Getting Started Guide](https://software.intel.com/en-us/iot/library/edison-getting-started) guides you through the steps needed to setup your board. This guide is general for every OS. If you want to check an specific getting started guide for your OS, you should check the following guides:
+* [Getting Started Guide for 64-bit Windows* machines](https://software.intel.com/en-us/get-started-edison-windows)
+* [Getting Started Guide for 32-bit Windows* machines](https://software.intel.com/en-us/get-started-edison-windows-32)
+* [Getting Started Guide for Mac* OS X* machines](https://software.intel.com/en-us/get-started-edison-osx)
+* [Getting Started Guide for Linux* machines](https://software.intel.com/en-us/get-started-edison-linux)
+
+In case you face any inconveniences following the [Intel's Getting Started Guide](https://software.intel.com/en-us/iot/library/edison-getting-started), or if you have general questions about the Intel® Edison, you can post them in the [Intel's Edison Community](https://communities.intel.com/community/tech/edison/content). The community is very active and you will receive help in a short time.

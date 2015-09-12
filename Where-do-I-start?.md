@@ -5,7 +5,7 @@ There, you will be asked for the expansion board you have: _Arduino* Expansion B
 * [Assembling Guide with the Arduino* Expansion Board](https://software.intel.com/en-us/articles/assemble-intel-edison-on-the-arduino-board)
 * [Assembling Guide with the Mini-Breakout Board](https://software.intel.com/en-us/articles/assemble-the-intel-edison-board-with-the-mini-breakout-board)
 
-Once you have assembled your Intel® Edison, you have to select the OS you are using in order to download the Edison's drivers. Then you will be ready for the next steps of the getting started guide.
+Once you have assembled your Intel® Edison, you have to select the OS you are using in order to download the [Edison's Drivers](https://github.com/MakersTeam/Edison/wiki/Edison's-Drivers). Then you will be ready for the next steps of the getting started guide.
 
 At the end, the [Intel's Getting Started Guide](https://software.intel.com/en-us/iot/library/edison-getting-started) asks for which IDE you prefer to use. You have three options to choose (you can setup all of them if you want):
 
